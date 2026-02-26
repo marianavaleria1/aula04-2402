@@ -1,0 +1,14 @@
+C:\Users\53825078809\Desktop\workspace#\LP\aula04 2402\bin\Debug\net9.0\aula04 2402.exe
+C:\Users\53825078809\Desktop\workspace#\LP\aula04 2402\bin\Debug\net9.0\aula04 2402.deps.json
+C:\Users\53825078809\Desktop\workspace#\LP\aula04 2402\bin\Debug\net9.0\aula04 2402.runtimeconfig.json
+C:\Users\53825078809\Desktop\workspace#\LP\aula04 2402\bin\Debug\net9.0\aula04 2402.dll
+C:\Users\53825078809\Desktop\workspace#\LP\aula04 2402\bin\Debug\net9.0\aula04 2402.pdb
+C:\Users\53825078809\Desktop\workspace#\LP\aula04 2402\obj\Debug\net9.0\aula04 2402.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\53825078809\Desktop\workspace#\LP\aula04 2402\obj\Debug\net9.0\aula04 2402.AssemblyInfoInputs.cache
+C:\Users\53825078809\Desktop\workspace#\LP\aula04 2402\obj\Debug\net9.0\aula04 2402.AssemblyInfo.cs
+C:\Users\53825078809\Desktop\workspace#\LP\aula04 2402\obj\Debug\net9.0\aula04 2402.csproj.CoreCompileInputs.cache
+C:\Users\53825078809\Desktop\workspace#\LP\aula04 2402\obj\Debug\net9.0\aula04 2402.dll
+C:\Users\53825078809\Desktop\workspace#\LP\aula04 2402\obj\Debug\net9.0\refint\aula04 2402.dll
+C:\Users\53825078809\Desktop\workspace#\LP\aula04 2402\obj\Debug\net9.0\aula04 2402.pdb
+C:\Users\53825078809\Desktop\workspace#\LP\aula04 2402\obj\Debug\net9.0\aula04 2402.genruntimeconfig.cache
+C:\Users\53825078809\Desktop\workspace#\LP\aula04 2402\obj\Debug\net9.0\ref\aula04 2402.dll
